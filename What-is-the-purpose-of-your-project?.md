@@ -1,0 +1,2 @@
+> ### What is the purpose of your project?
+The purpose of my project is to host all the custom elements that 522AA has. This includes the servers, role structure information, bots used, code of conduct, room layouts, custom emojis, and more. It will also be useful to discuss possible improvements and changes to the server and to speed up its development (after all, that's the magic of open source 😊).  
