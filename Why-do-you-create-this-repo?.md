@@ -1,0 +1,2 @@
+> ### Why do you create this repo?
+I created this repo because I wanted to share with the community my Discord server's resources. At first this repository was going to host the source code of an experimental bot called `Barbero` but I have decided to separate that code and host it in another repository. This repository will now host all the resources, branding, and structure of my 522AA server.
